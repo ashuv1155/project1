@@ -1,0 +1,7 @@
+{
+  "name": "NexusAI Support Bot",
+  "description": "A high-performance, intelligent chatbot for customer support and FAQs, powered by Gemini 3 Flash. Features contextual memory, chat history management, and a modern responsive interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
